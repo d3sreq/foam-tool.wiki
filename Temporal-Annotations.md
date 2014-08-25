@@ -32,6 +32,7 @@ Intuitive meaning:
  1. Finally, if `#use` is visited, there must have been a `#create` visited before.
 
 Formally defined semantics in TADL:
+
 	## at least one branch with "use" required after "create"
 	CTL AG(create -> EF(use))
 
@@ -45,6 +46,7 @@ Formally defined semantics in TADL:
 Intuitive meaning:
 
 Formally defined semantics in TADL:
+
 	## after "open" there must be "close"
 	CTL AG(open -> AF(close))
 
