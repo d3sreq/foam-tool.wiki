@@ -11,7 +11,7 @@ PLTL (LTL with operators related to the past).
 
 ## Temporal operators
 
-<a href="#ctl"/> **Supported [CTL] operators (related to the future):**
+<a name="ctl"/> **Supported [CTL] operators (related to the future):**
 + **AX(φ)** : **φ** holds on all paths in the next state.  
 + **AX(φ)** : **φ** holds on all paths in the next state.  
 + **AG(φ)** : **φ** holds on all paths in all states.  
