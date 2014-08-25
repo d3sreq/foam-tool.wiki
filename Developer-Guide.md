@@ -24,8 +24,6 @@ First clone git repository of the Foam tool using
 1. Download and install [GraphViz](http://www.graphviz.org/Download.php). Make sure that `dot -V` works from command line.
 2. Download and install [NuSMV binaries](http://nusmv.fbk.eu/NuSMV/download/getting_bin-v2.html). Choose version without ZCHAFF. Add `bin` directory to the `PATH` variable and make sure that `NuSMV -h` works.
 
-## Indexed BND repository
-FOAM tool is developed as a set of loosely coupled OSGI bundles. To use them as a libraries access
-[[https://foam-tool.ci.cloudbees.com/job/foam-tool/lastSuccessfulBuild/artifact/release/repository/]]
-
-[[img/MethodDetailSimple.png]]
+## OSGI repository
+FOAM tool is developed as a set of loosely coupled OSGI bundles. OSGI repository with latest successful build is accesible at
+https://foam-tool.ci.cloudbees.com/job/foam-tool/lastSuccessfulBuild/artifact/release/repository/
