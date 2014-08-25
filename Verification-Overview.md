@@ -6,8 +6,8 @@
 
 Temporal annotations allow expressing temporal invariants among use-case steps in the whole use-case model without requiring an in-depth knowledge of the underlying temporal logic
 [CTL](#ctl) (Computational Tree Logic),
-LTL (Linear Time Logic) or
-PLTL (LTL with operators related to the past).
+[LTL](#ltl) (Linear Time Logic) or
+[PLTL](#pltl) (LTL with operators related to the past).
 
 ## Temporal operators
 
@@ -22,7 +22,7 @@ PLTL (LTL with operators related to the past).
 + **EF(φ)** : There is a path with a state in the future where **φ** holds.  
 + **E[α U β]** : There is a path where at some point **β** holds while in the meantime **α** holds.  
 
-<LTL> **Supported LTL operators (related to the future):**
+**Supported LTL operators (related to the future):**
 + **X(φ)** : "Next", i.e., **φ** holds in the next state.
 + **G(φ)** : "Globally", i.e., **φ** holds in all states.
 + **F(φ)** : "Future", i.e., there is a state in the future where **φ** holds.
