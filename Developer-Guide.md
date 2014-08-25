@@ -23,7 +23,10 @@ First clone git repository of the Foam tool using
 ## Graphviz and NuSMV
 Follow steps for Graphviz and NuSMV installation in [User Guide](User-Guide#graphviz-and-nusmv).
 
-## OSGI repository
-FOAM tool is developed as a set of loosely coupled OSGI bundles. OSGI repository with latest successful build is accesible at:
+## OSGi repository
+FOAM tool is developed as a set of loosely coupled OSGi bundles.
+OSGi repository with latest successful build is accesible at:
 
 https://foam-tool.ci.cloudbees.com/job/foam-tool/lastSuccessfulBuild/artifact/release/repository/
+
+It can be nicely integrated with the [BND build system](http://www.aqute.biz/Bnd) and [BNDTOOLS plugin for Eclipse](http://bndtools.org/) as an indexed repository.
