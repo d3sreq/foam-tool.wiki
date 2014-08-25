@@ -21,7 +21,7 @@ First clone git repository of the Foam tool using
   2. Select "Import existing projects", select all projects and finish the wizard. Projects should automatically compile.
 
 ## Graphviz and NuSMV
-Follow steps for Graphviz and NuSMV installation in [User Guide](User-Guide).
+Follow steps for Graphviz and NuSMV installation in [User Guide](User-Guide#graphviz-and-nusmv).
 
 ## OSGI repository
 FOAM tool is developed as a set of loosely coupled OSGI bundles. OSGI repository with latest successful build is accesible at:
