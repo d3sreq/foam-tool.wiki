@@ -1,5 +1,3 @@
-# Temporal Annotations
-
 Temporal annotations allow expressing temporal invariants among use-case steps in the whole use-case model without requiring an in-depth knowledge of the underlying temporal logic
 [CTL](#ctl) (Computational Tree Logic),
 [LTL](#ltl) (Linear Time Logic) or
@@ -8,9 +6,24 @@ Temporal annotations allow expressing temporal invariants among use-case steps i
 FOAM allows these annotation to be user-defined.
 In particular, it distinguishes two types of users:
  1. **experts in temporal logic** who prepare templates of annotations using our TADL language
- 2. **domain engineers** who refer to the names of these templates when associating use-case steps with annotations. For this activity a detailed knowledge of the temporal logic is **not necessary**.
+ 2. **domain engineers** who use a prepared set of annotations when writing use-case text.
+For this activity a detailed knowledge of the temporal logic is **not necessary**.
+During verification, if an error is detected, it is presented to the user in a human-readable way.
 
- temporal constraint expressed by a formula is also written down in a human-readable form for error reporting which is useful for showing a counter-example to the user.
+For example, a useful pair of annotations is "create-use".
+Its intuitive meaning is that:
+ 1. Whenever the execution flow visits a `#(create:x)` annotation, there must be at least one branch in which the corresponding `#(use:x)` annotation is encountered.
+ 1. Only a single `#(create:x)` may be visited on a trace. However, multiple `#(use:x)` annotations are allowed.
+ 1. Finally, if `#(use:x)` is visited, there must have been a `#(create:x)` visited before.
+
+As already mentioned, such constraints are part are defined one by an expert in temporal logic in a generic way and used in different contexts by domain experts.
+
+So far, we collected a number of useful annotation groups:
++ **create-use** :  
++ **open-close** : useful for modeling operations that need to be finished ones started
++ **exclude** : useful for marking places in the specification which should not appear on the same execution trace
++ **init-process-release** : similar to the **open-close** group.
+However, here we have a sequence of steps between **init** and **process** and then steps between **process** and **release**.
 
 
 ## Operators in temporal formulae
