@@ -4,9 +4,11 @@
 
 ## Temporal Annotations
 
+Temporal annotations allow expressing temporal invariants among use-case steps in the whole use-case model without requiring an in-depth knowledge of the underlying temporal logic [CTL] (Computational Tree Logic), [LTL] (Linear Time Logic) or [PLTL] (LTL with operators related to the past).
+
 ## Temporal operators
 
-**Supported CTL operators (related to the future):**
+**Supported [CTL] operators (related to the future):**
 + **AX(φ)** : **φ** holds on all paths in the next state.  
 + **AX(φ)** : **φ** holds on all paths in the next state.  
 + **AG(φ)** : **φ** holds on all paths in all states.  
@@ -32,7 +34,7 @@
 + **[α T β]**: "Triggered" is the temporal dual for **R** (Release), which means that **[α T β]** is equivalent to **¬[¬α S ¬β]**. In other words, **β** holds up until the present, starting from the time-step where **α** was true. If **α** never was true, then **β** must have been true always in the past.
 
 ## TADL templates
-
+LTL logic
 ## Input format
 
 # Verification overview
