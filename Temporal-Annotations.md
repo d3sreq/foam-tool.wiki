@@ -16,9 +16,7 @@ So far, we collected a number of useful annotations, but the list is not limited
 + `#init + #process + #release` : Similar to the `#open + #close` group.
 However, here we have a sequence of steps between `#init` and `#process` and then steps between `#process` and `#release`, strictly in this order.
 
-As already mentioned, such constraints are defined by an expert in temporal logic in a generic way and used in different contexts by domain experts. 
-
-# Details for TADL developers
+# More details for TADL developers
 Below you can find details intended only for TADL developers and not for domain experts.
 
 ## TADL langauge
