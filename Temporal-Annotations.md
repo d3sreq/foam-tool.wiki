@@ -26,12 +26,12 @@ Below you can find details intended only for TADL developers and not for domain 
 TADL (Temporal Annotation Definition Language) is a simple language for defining semantics of temporal annotations. These annotations come in groups, e.g. `#open + #close`. The semantics is defined as a set of temporal formulae that share variables, e.g. variables "open" and "close" in case of the `#open + #close` group.
 
 ### Annotation group: create-use
-Its intuitive meaning is that
+Intuitive meaning:
  1. Whenever the execution flow visits a `#create` annotation, there must be at least one branch in which the corresponding `#use` annotation is encountered.
  1. Only a single `#create` may be visited on a trace. However, multiple `#use` annotations are allowed.
  1. Finally, if `#use` is visited, there must have been a `#create` visited before.
 
-Formally in TADL:
+Formally defined semantics in TADL:
 	## at least one branch with "use" required after "create"
 	CTL AG(create -> EF(use))
 
@@ -42,6 +42,9 @@ Formally in TADL:
 	LTL G(use -> O(create))
 
 ### Annotation group: open-close
+Intuitive meaning:
+
+Formally defined semantics in TADL:
 	## after "open" there must be "close"
 	CTL AG(open -> AF(close))
 
