@@ -10,20 +10,15 @@ In particular, it distinguishes two types of users:
 For this activity a detailed knowledge of the temporal logic is **not necessary**.
 During verification, if an error is detected, it is presented to the user in a human-readable way.
 
-For example, a useful pair of annotations is "create-use".
-Its intuitive meaning is that:
- 1. Whenever the execution flow visits a `#(create:x)` annotation, there must be at least one branch in which the corresponding `#(use:x)` annotation is encountered.
- 1. Only a single `#(create:x)` may be visited on a trace. However, multiple `#(use:x)` annotations are allowed.
- 1. Finally, if `#(use:x)` is visited, there must have been a `#(create:x)` visited before.
+So far, we collected a number of useful annotations:
++ **create-use** : Useful when modeling resources that are created at one location and later used on (potentially multiple) places in the specification. 
++ **open-close** : Useful for modeling operations that need to be finished ones started
++ **exclude** : Useful for marking places in the specification which should not appear on the same execution trace
++ **init-process-release** : Similar to the **open-close** group.
+However, here we have a sequence of steps between **init** and **process** and then steps between **process** and **release**.
 
 As already mentioned, such constraints are part are defined one by an expert in temporal logic in a generic way and used in different contexts by domain experts.
 
-So far, we collected a number of useful annotation groups:
-+ **create-use** :  
-+ **open-close** : useful for modeling operations that need to be finished ones started
-+ **exclude** : useful for marking places in the specification which should not appear on the same execution trace
-+ **init-process-release** : similar to the **open-close** group.
-However, here we have a sequence of steps between **init** and **process** and then steps between **process** and **release**.
 
 
 ## Operators in temporal formulae
@@ -65,6 +60,11 @@ Internally, all formulae are transformed into a proper representation supported 
 ## TADL templates
 
 ### Annotation group: create-use
+Its intuitive meaning is that
+ 1. Whenever the execution flow visits a `#(create:x)` annotation, there must be at least one branch in which the corresponding `#(use:x)` annotation is encountered.
+ 1. Only a single `#(create:x)` may be visited on a trace. However, multiple `#(use:x)` annotations are allowed.
+ 1. Finally, if `#(use:x)` is visited, there must have been a `#(create:x)` visited before.
+
 	## at least one branch with "use" required after "create"
 	CTL AG(create -> EF(use))
 
