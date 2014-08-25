@@ -11,7 +11,7 @@
 ## Input format
 
 # Verification overview
-![Figure showing the pipeline](testik.png)
+[[img/MethodDetailSimple.png]]
 
 ## From use-cases to LTS
 
