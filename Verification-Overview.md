@@ -11,9 +11,8 @@
 ## Input format
 
 # Verification overview
-Figure showing the pipeline
+![Figure showing the pipeline](img/MethodDetailSimple.png)
 
 ## From use-cases to LTS
 
 ## From LTS to NuSMV
-
