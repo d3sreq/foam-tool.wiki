@@ -5,13 +5,13 @@
 ## Temporal Annotations
 
 Temporal annotations allow expressing temporal invariants among use-case steps in the whole use-case model without requiring an in-depth knowledge of the underlying temporal logic
-[[CTL (Computational Tree Logic)|CTL]],
-[[LTL (Linear Time Logic)|LTL]] or
-[[PLTL (LTL with operators related to the past)|PLTL]].
+[CTL](#ctl) (Computational Tree Logic),
+LTL (Linear Time Logic) or
+PLTL (LTL with operators related to the past).
 
 ## Temporal operators
 
-**Supported [CTL] operators (related to the future):**
+<a href="#ctl"/> **Supported [CTL] operators (related to the future):**
 + **AX(φ)** : **φ** holds on all paths in the next state.  
 + **AX(φ)** : **φ** holds on all paths in the next state.  
 + **AG(φ)** : **φ** holds on all paths in all states.  
@@ -22,14 +22,14 @@ Temporal annotations allow expressing temporal invariants among use-case steps i
 + **EF(φ)** : There is a path with a state in the future where **φ** holds.  
 + **E[α U β]** : There is a path where at some point **β** holds while in the meantime **α** holds.  
 
-**Supported LTL operators (related to the future):**
+<LTL> **Supported LTL operators (related to the future):**
 + **X(φ)** : "Next", i.e., **φ** holds in the next state.
 + **G(φ)** : "Globally", i.e., **φ** holds in all states.
 + **F(φ)** : "Future", i.e., there is a state in the future where **φ** holds.
 + **[α U β]** : "Until", i.e., at some point **β** holds while in the meantime **α** holds.
 + **[α R β]** : "Release", is equivalent to **¬[¬α U ¬β]**. It means that **β** holds until and including the point where **α** first holds; if **α** never holds, **β** must remain holding forever.
 
-**Supported PLTL operators (related to the past):**
+<PLTL>**Supported PLTL operators (related to the past):**
 + **Y(φ)**: "Yesterday", i.e., **φ** holds in the previous state.
 + **H(φ)**: "Historically", i.e., **φ** holds on all states in the past.
 + **O(φ)**: "Once", i.e., **φ** holds in some state in the past.
