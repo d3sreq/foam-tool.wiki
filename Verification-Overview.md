@@ -11,7 +11,7 @@ Temporal annotations allow expressing temporal invariants among use-case steps i
 
 ## Temporal operators
 
-<a name="ctl"/> **Supported [CTL] operators (related to the future):**
+### Supported [CTL] operators (related to the future):
 + **AX(φ)** : **φ** holds on all paths in the next state.  
 + **AX(φ)** : **φ** holds on all paths in the next state.  
 + **AG(φ)** : **φ** holds on all paths in all states.  
@@ -22,14 +22,14 @@ Temporal annotations allow expressing temporal invariants among use-case steps i
 + **EF(φ)** : There is a path with a state in the future where **φ** holds.  
 + **E[α U β]** : There is a path where at some point **β** holds while in the meantime **α** holds.  
 
-**Supported LTL operators (related to the future):**
+### Supported LTL operators (related to the future):
 + **X(φ)** : "Next", i.e., **φ** holds in the next state.
 + **G(φ)** : "Globally", i.e., **φ** holds in all states.
 + **F(φ)** : "Future", i.e., there is a state in the future where **φ** holds.
 + **[α U β]** : "Until", i.e., at some point **β** holds while in the meantime **α** holds.
 + **[α R β]** : "Release", is equivalent to **¬[¬α U ¬β]**. It means that **β** holds until and including the point where **α** first holds; if **α** never holds, **β** must remain holding forever.
 
-<PLTL>**Supported PLTL operators (related to the past):**
+<a name="pltl"/> **Supported PLTL operators (related to the past):**
 + **Y(φ)**: "Yesterday", i.e., **φ** holds in the previous state.
 + **H(φ)**: "Historically", i.e., **φ** holds on all states in the past.
 + **O(φ)**: "Once", i.e., **φ** holds in some state in the past.
