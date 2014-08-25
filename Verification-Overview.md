@@ -4,7 +4,10 @@
 
 ## Temporal Annotations
 
-Temporal annotations allow expressing temporal invariants among use-case steps in the whole use-case model without requiring an in-depth knowledge of the underlying temporal logic [CTL] (Computational Tree Logic), [LTL] (Linear Time Logic) or [PLTL] (LTL with operators related to the past).
+Temporal annotations allow expressing temporal invariants among use-case steps in the whole use-case model without requiring an in-depth knowledge of the underlying temporal logic
+[[CTL (Computational Tree Logic)|CTL]],
+[[LTL (Linear Time Logic)|LTL]] or
+[[PLTL (LTL with operators related to the past)|PLTL]].
 
 ## Temporal operators
 
