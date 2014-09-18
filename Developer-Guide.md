@@ -14,7 +14,7 @@ First clone git repository of the Foam tool using
 
 1. Download and install [Eclipse Luna (Eclipse Modeling Tools)](https://www.eclipse.org/downloads/packages/eclipse-modeling-tools/lunar)
 2. [Install Bndtools plugin](http://bndtools.org/installation.html) (tested with version 2.3.0)
-3. Install Xtend and Xtext. Both can be installed via Help -> Eclipse Marketplace (tested with version 2.6.0)
+3. Install Xtend and Xtext. Both can be installed via Help -> Eclipse Marketplace (tested with version 2.7.2)
 4. Again using Eclipse Marketplace install Gradle IDE Pack
 5. Import projects. 
   1. Select File -> Import -> Git -> Projects from Git -> Existings local repository and browse to the directory of the cloned project.
