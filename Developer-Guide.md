@@ -32,7 +32,7 @@ Editor for use-cases is based on [Eclipse Orion](eclipse.org/orion/). Developed 
 3. Start server in `org.foam.editor` directory by executing `http-server ./`
 4. Start Eclipse Orion and log in.
 5. Install FOAM Orion plugin(s). Choose Settings -> Plugins -> Install.
-  1. Enter http://0.0.0.0:8081/usecasePlugin/web/plugins/languages/usecase/usecasePlugin.html As Plugin URL and Submit.
+  1. Enter http://0.0.0.0:8081/usecasePlugin/web/plugins/languages/usecase/usecasePlugin.html into "Plugin URL" field and click "Submit".
 
 ## OSGi repository
 FOAM tool is developed as a set of loosely coupled OSGi bundles.
