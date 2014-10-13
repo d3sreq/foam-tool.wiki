@@ -17,11 +17,22 @@ First clone git repository of the Foam tool using
 3. Install Xtend and Xtext. Both can be installed via Help -> Eclipse Marketplace (tested with version 2.7.2)
 4. Again using Eclipse Marketplace install Gradle IDE Pack
 5. Import projects. 
-  1. Select File -> Import -> Git -> Projects from Git -> Existings local repository and browse to the directory of the cloned project.
+  1. Select File -> Import -> Git -> Projects from Git -> Existing local repository and browse to the directory of the cloned project.
   2. Select "Import existing projects", select all projects and finish the wizard. Projects should automatically compile.
 
 ## Graphviz and NuSMV
 Follow steps for Graphviz and NuSMV installation in [User Guide](User-Guide#graphviz-and-nusmv).
+
+## Orion client
+
+Editor for use-cases is based on [Eclipse Orion](eclipse.org/orion/). Developed Orion plugins have to be accessible via http so that they can be tested in the running Orion instance. We use [http-server](https://github.com/nodeapps/http-server) for this reason.
+
+1. Download and install [Eclipse Orion](http://download.eclipse.org/orion/) (tested with version 7.0S5)
+2. Install http-server using `npm install http-server`
+3. Start server in `org.foam.editor` directory by executing `http-server ./`
+4. Start Eclipse Orion and log in.
+5. Install FOAM Orion plugin(s). Choose Settings -> Plugins -> Install.
+  1. Enter http://0.0.0.0:8081/usecasePlugin/web/plugins/languages/usecase/usecasePlugin.html As Plugin URL and Submit.
 
 ## OSGi repository
 FOAM tool is developed as a set of loosely coupled OSGi bundles.
