@@ -23,16 +23,24 @@ First clone git repository of the Foam tool using
 ## Graphviz and NuSMV
 Follow steps for Graphviz and NuSMV installation in [User Guide](User-Guide#graphviz-and-nusmv).
 
-## Orion client
+## Orion server and client
 
 Editor for use-cases is based on [Eclipse Orion](eclipse.org/orion/). Developed Orion plugins have to be accessible via http so that they can be tested in the running Orion instance. We use [http-server](https://github.com/nodeapps/http-server) for this reason.
 
 1. Download and install [Eclipse Orion](http://download.eclipse.org/orion/) (tested with version 7.0S5)
-2. Install http-server using `npm install http-server`
-3. Start server in `org.foam.editor` directory by executing `http-server ./`
-4. Start Eclipse Orion and log in.
-5. Install FOAM Orion plugin(s). Choose Settings -> Plugins -> Install.
-  1. Enter http://0.0.0.0:8081/usecasePlugin/web/plugins/languages/usecase/usecasePlugin.html into "Plugin URL" field and click "Submit".
+2. Add `orion.conf` file into orion root dir (on the same level as executable `orion` file) and insert following setting (adjust path according to location of your repository clone):
+```orion.file.allowedPaths=/home/jirka/projects/foam-tool/org.foam.orion.client``` This configuration allows orion server to access specified path on local file system. This way you can develop FOAM plugin for Orion directly in the running Orion instance.
+3. Start Eclipse Orion and log in.
+4. Install http server providing developed Orion plugins via http:
+  1. Install http-server using `npm install http-server`
+  2. Start server in `org.foam.editor` directory by executing `http-server ./ -p 8083`. 
+5. Install FOAM Orion plugin(s). Choose Settings -> Plugins -> Install. Enter http://0.0.0.0:8083/usecasePlugin/web/plugins/languages/usecase/usecasePlugin.html into "Plugin URL" field and click "Submit".
+6. Import `foam-client` plugin into Orion. Choose File -> New -> Link to Server. Set `org.foam.orion.client` as Name and `/home/jirka/projects/foam-tool/org.foam.orion.client` as Server path (adjust path)
+7. Add `NuSMV` and `dot` binaries to the `PATH` env. variable in the Eclipse run configuration. Select Run -> Run Configuration -> OSGi Framework -> run-equinox.bndrun -> Environment -> New. Add `PATH` to the Name field and path to `NuSMV` binary and `dot` binary separated by colon (e.g.`/home/jirka/Downloads/NuSMV-2.5.4-x86_64-unknown-linux-gnu/bin:/usr/bin`).
+8. Create symlink for Orion workspace. Go into directory `org.foam.orion.server` and execute `ln -s /home/jirka/orion5/eclipse/serverworkspace/ workspace` (change according to Orion installation). This way running Orion server and developed FOAM Orion servlet share Orion workspace.
+9. From Eclipse project `org.foam.orion.server` run `run-equinox.bndrun` configuration.
+
+When you click on _Resolve_ in `run-equinox.bndrun` remove manually bundles `slf4j.api` and `javax.servlet;version='[3.0.0,3.0.1)'` from Run Bundles.
 
 ## OSGi repository
 FOAM tool is developed as a set of loosely coupled OSGi bundles.
