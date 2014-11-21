@@ -46,6 +46,6 @@ When you click on _Resolve_ in `run-equinox.bndrun` remove manually bundles `slf
 FOAM tool is developed as a set of loosely coupled OSGi bundles.
 OSGi repository with latest successful build is accesible at:
 
-https://foam-tool.ci.cloudbees.com/job/foam-tool/lastSuccessfulBuild/artifact/release/repository/
+http://india.ms.mff.cuni.cz/hudson/view/foam-tool/job/foam-tool/lastSuccessfulBuild/artifact/release/repository/
 
 It can be nicely integrated with the [BND build system](http://www.aqute.biz/Bnd) and [BNDTOOLS plugin for Eclipse](http://bndtools.org/) as an indexed repository.
