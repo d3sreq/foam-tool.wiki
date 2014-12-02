@@ -49,3 +49,9 @@ OSGi repository with latest successful build is accesible at:
 http://india.ms.mff.cuni.cz/hudson/view/foam-tool/job/foam-tool/lastSuccessfulBuild/artifact/release/repository/
 
 It can be nicely integrated with the [BND build system](http://www.aqute.biz/Bnd) and [BNDTOOLS plugin for Eclipse](http://bndtools.org/) as an indexed repository.
+
+## Problems with build in Eclipse
+Sometimes xtend evinces strange behavior - it shows compile errors but as soon as you do some insignificant change (add whitespace) and save the file, the error marks are grayed out in the editor. The error dissapears from the editor but remains in the problem view.
+
+When this situation occurs, try to remove all projects from the workspace and import them again from the local git clone.
+
