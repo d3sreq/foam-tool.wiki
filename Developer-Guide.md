@@ -32,7 +32,7 @@ Editor for use-cases is based on [Eclipse Orion](eclipse.org/orion/). Developed 
 ```orion.file.allowedPaths=/home/jirka/projects/foam-tool/org.foam.orion.client``` This configuration allows orion server to access specified path on local file system. This way you can develop FOAM plugin for Orion directly in the running Orion instance.
 3. Start Eclipse Orion and log in.
 4. Install http server providing developed Orion plugins via http:
-  1. Install http-server using `npm install http-server`
+  1. Install http-server using `npm install http-server -g`
   2. Start server in `org.foam.editor` directory by executing `http-server ./ -p 8083`. 
 5. Install FOAM Orion plugin(s). Choose Settings -> Plugins -> Install. Enter http://0.0.0.0:8083/usecasePlugin/web/plugins/languages/usecase/usecasePlugin.html into "Plugin URL" field and click "Submit".
 6. Import `foam-client` plugin into Orion. Choose File -> New -> Link to Server. Set `org.foam.orion.client` as Name and `/home/jirka/projects/foam-tool/org.foam.orion.client` as Server path (adjust path)
